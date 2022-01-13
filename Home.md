@@ -17,4 +17,17 @@ COBIT 2019: Podprtost cilja BAI06 - Upravljane IT spremembe​
 
 * katere prakse cilja BAI06 so podprte s storitvijo GitHub in v kolikšni meri so podprti?
 
+Podprti so:
+
+04- Maneged IT-related bussines work 30%
+07- Delivery of IT services in line with bussines requirements 30%
+10- Security of information, processing inostructure and applications 40%
+
 * katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
+
+Lahko omogočimo hitro in zanesljivo dostavo
+sprememb v podjetju. Zmanjšanje tveganja
+negativnega vpliva na stabilnost ali celovitost
+spremenjenega okolja.
+
+
