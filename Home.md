@@ -11,3 +11,10 @@ V aplikaciji se pričakuje da bodo možnost prijave in odjave iz sistema, ter re
 Uporabniki
 * Admin (Možnost upravljanja drugih uporabnikov)
 * Navadni uporabniki
+
+
+COBIT 2019: Podprtost cilja BAI06 - Upravljane IT spremembe​
+
+* katere prakse cilja BAI06 so podprte s storitvijo GitHub in v kolikšni meri so podprti?
+
+* katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
